@@ -1,0 +1,50 @@
+# ads.txt for example.com
+# Last updated: 2026-12-02
+# Questions: adops@example.com
+#
+# Format: <ad system domain>, <account ID>, <DIRECT|RESELLER>[, <certification authority ID>]
+# All account IDs below are placeholders.
+
+# ---------------------------------------------------------------
+# Variables
+# ---------------------------------------------------------------
+OWNERDOMAIN=example.com
+CONTACT=adops@example.com
+CONTACT=https://example.com/advertising
+SUBDOMAIN=news.example.com
+SUBDOMAIN=video.example.com
+
+# ---------------------------------------------------------------
+# Google Ad Manager / AdX / AdSense (our own accounts)
+# ---------------------------------------------------------------
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# ---------------------------------------------------------------
+# Header bidding: our own SSP accounts
+# ---------------------------------------------------------------
+pubmatic.com, 100001, DIRECT, 5d62403b186f2ace
+openx.com, 500000001, DIRECT, 6a698e2ec38604c6
+rubiconproject.com, 10001, DIRECT, 0bfd66d529a55807
+indexexchange.com, 180001, DIRECT, 50b1c356f2c5c8fc
+appnexus.com, 9001, DIRECT, f5ab79cb980f11d1
+triplelift.com, 7001, DIRECT, 6c33edb13117fd86
+sharethrough.com, abcd1234, DIRECT, d53b998a7bd4ecd2
+
+# ---------------------------------------------------------------
+# Native / video partners
+# ---------------------------------------------------------------
+teads.tv, 20001, DIRECT, 15a9c44f6d26cbe1
+
+# ---------------------------------------------------------------
+# Resellers authorized through our monetization partner
+# ---------------------------------------------------------------
+google.com, pub-1111111111111111, RESELLER, f08c47fec0942fa0
+pubmatic.com, 100002, RESELLER, 5d62403b186f2ace
+rubiconproject.com, 10002, RESELLER, 0bfd66d529a55807
+smartadserver.com, 3001, RESELLER, 060d053dcf45cbf3
+
+# ---------------------------------------------------------------
+# Line with an inline comment, and a line with an extension field
+# ---------------------------------------------------------------
+openx.com, 500000002, RESELLER, 6a698e2ec38604c6 # EU only
+exchange.example, 42, DIRECT;region=eu

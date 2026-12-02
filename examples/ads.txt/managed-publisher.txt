@@ -1,0 +1,25 @@
+# ads.txt for a site whose ad sales are managed by a sales house
+#
+# OWNERDOMAIN   = the company that owns this site
+# MANAGERDOMAIN = the company that sells its inventory
+#                 (optionally with an ISO 3166-1 alpha-2 country code
+#                  when a manager only covers one country)
+#
+# Partners' sellers.json entries for these accounts should list
+# "domain": "saleshouse.example" (or "publisher-group.example").
+
+OWNERDOMAIN=publisher-group.example
+MANAGERDOMAIN=saleshouse.example
+MANAGERDOMAIN=regional-sales.example, CA
+CONTACT=adops@publisher-group.example
+
+# Accounts owned and operated by the publisher
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Accounts operated by the sales house on our behalf
+google.com, pub-2222222222222222, RESELLER, f08c47fec0942fa0
+pubmatic.com, 100003, RESELLER, 5d62403b186f2ace
+indexexchange.com, 180003, RESELLER, 50b1c356f2c5c8fc
+
+# Accounts operated by the regional (Canada) manager
+rubiconproject.com, 10003, RESELLER, 0bfd66d529a55807 # CA

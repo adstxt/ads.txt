@@ -1,0 +1,25 @@
+name: 🐞 Correction or outdated information
+description: Something in the docs or examples is wrong, unclear or out of date
+title: 'Correction: '
+labels: ['correction']
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File or section
+      description: Where the problem is.
+      placeholder: docs/ads-txt-spec.md, "Variables"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong, and what it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the official spec, the ad system's sellers.json or docs, or a live file that shows the correct information.
+      placeholder: https://iabtechlab.com/ads-txt/

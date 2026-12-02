@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "contact_email": "sellers@ssp.example",
+  "contact_address": "Example SSP Inc., 1 Example Street, Example City, 00000, US",
+  "identifiers": [
+    {
+      "name": "TAG-ID",
+      "value": "0000000000000000"
+    }
+  ],
+  "sellers": [
+    {
+      "seller_id": "12345",
+      "name": "Example Media Inc.",
+      "domain": "example.com",
+      "seller_type": "PUBLISHER"
+    },
+    {
+      "seller_id": "23456",
+      "name": "Example Sales House Ltd.",
+      "domain": "saleshouse.example",
+      "seller_type": "INTERMEDIARY"
+    },
+    {
+      "seller_id": "34567",
+      "name": "Example Network LLC",
+      "domain": "network.example",
+      "seller_type": "BOTH",
+      "comment": "Owns some sites and resells others"
+    },
+    {
+      "seller_id": "45678",
+      "seller_type": "PUBLISHER",
+      "is_confidential": 1,
+      "comment": "Individual publisher; identity withheld"
+    }
+  ]
+}

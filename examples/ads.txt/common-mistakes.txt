@@ -1,0 +1,50 @@
+# WARNING: THIS FILE IS INTENTIONALLY INVALID. DO NOT PUBLISH IT.
+# Each mistake is followed by the corrected line.
+
+# 1. URL instead of a bare domain
+# WRONG: https://www.google.com/, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# 2. AdSense "ca-" prefix
+# WRONG: google.com, ca-pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# 3. Missing commas
+# WRONG: pubmatic.com 100001 DIRECT 5d62403b186f2ace
+pubmatic.com, 100001, DIRECT, 5d62403b186f2ace
+
+# 4. Semicolons instead of commas (";" starts an extension field)
+# WRONG: openx.com; 500000001; DIRECT
+openx.com, 500000001, DIRECT, 6a698e2ec38604c6
+
+# 5. Typo in the relationship
+# WRONG: rubiconproject.com, 10001, DIRCT, 0bfd66d529a55807
+rubiconproject.com, 10001, DIRECT, 0bfd66d529a55807
+
+# 6. Missing relationship field
+# WRONG: indexexchange.com, 180001
+indexexchange.com, 180001, DIRECT, 50b1c356f2c5c8fc
+
+# 7. Smart quotes pasted from a word processor
+# WRONG: “appnexus.com”, “9001”, “DIRECT”
+appnexus.com, 9001, DIRECT, f5ab79cb980f11d1
+
+# 8. Partner's RESELLER line changed to DIRECT
+# WRONG: pubmatic.com, 100002, DIRECT, 5d62403b186f2ace   (partner said RESELLER)
+pubmatic.com, 100002, RESELLER, 5d62403b186f2ace
+
+# 9. Variable written with a colon or spaces in the name
+# WRONG: OWNER DOMAIN: example.com
+OWNERDOMAIN=example.com
+
+# 10. Certification ID belonging to a different ad system
+# WRONG: openx.com, 500000001, DIRECT, f08c47fec0942fa0   (that is Google's ID)
+openx.com, 500000001, DIRECT, 6a698e2ec38604c6
+
+# 11. Comment without "#"
+# WRONG: Google accounts below
+# Google accounts below
+
+# 12. HTML in the file (often from a CMS or an SPA fallback page)
+# WRONG: <p>google.com, pub-0000000000000000, DIRECT</p>
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

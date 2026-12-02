@@ -1,0 +1,30 @@
+name: 💡 New example, reference or topic
+description: Suggest an example, server config, ad system ID, tool or reference to add
+title: 'Suggestion: '
+labels: ['enhancement']
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like added?
+      options:
+        - Example file
+        - Server or platform config
+        - Ad system certification (TAG) ID
+        - Reference or tool
+        - New guide or topic
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What it is and why it helps. Use placeholder account IDs, never real ones.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link that confirms the information, if any.

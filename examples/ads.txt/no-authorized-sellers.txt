@@ -1,0 +1,7 @@
+# ads.txt for a domain that authorizes NO programmatic sellers.
+#
+# Publishing this placeholder record (as defined in the ads.txt spec)
+# tells buyers that any programmatic inventory claiming to be this
+# domain is unauthorized. An empty file is NOT the same thing.
+
+placeholder.example.com, placeholder, DIRECT, placeholder

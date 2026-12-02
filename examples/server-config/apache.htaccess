@@ -1,0 +1,18 @@
+# Apache (.htaccess in the web root, or inside <VirtualHost>)
+# Serve ads.txt / app-ads.txt as plain text and keep them out of CMS/app rewrites.
+
+<FilesMatch "^(app-)?ads\.txt$">
+    ForceType text/plain
+    AddDefaultCharset UTF-8
+    Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+
+# If a CMS or framework rewrites every request to index.php, make sure the
+# real file is served first. Place this BEFORE the CMS rewrite rules.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app-)?ads\.txt$ - [L]
+</IfModule>
+
+# Optional: redirect to a managed ads.txt hosted elsewhere (one off-domain redirect allowed)
+# Redirect 301 /ads.txt https://managed-adstxt.example/example.com/ads.txt

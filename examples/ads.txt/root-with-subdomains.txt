@@ -1,0 +1,24 @@
+# https://example.com/ads.txt  (root domain)
+#
+# SUBDOMAIN tells crawlers that these subdomains have their OWN ads.txt:
+#   https://news.example.com/ads.txt
+#   https://sports.example.com/ads.txt
+#
+# Subdomains NOT listed here (e.g. blog.example.com) are covered by this file.
+# SUBDOMAIN is only valid in the root domain's file.
+
+OWNERDOMAIN=example.com
+CONTACT=adops@example.com
+
+SUBDOMAIN=news.example.com
+SUBDOMAIN=sports.example.com
+
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+pubmatic.com, 100001, DIRECT, 5d62403b186f2ace
+
+# ----------------------------------------------------------------------
+# https://news.example.com/ads.txt  (separate file on the subdomain)
+# ----------------------------------------------------------------------
+# OWNERDOMAIN=example.com
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# openx.com, 500000001, DIRECT, 6a698e2ec38604c6

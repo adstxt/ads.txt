@@ -1,0 +1,45 @@
+{
+  "id": "bid-request-001",
+  "site": {
+    "domain": "example.com",
+    "page": "https://example.com/news/article-1",
+    "publisher": {
+      "id": "12345",
+      "domain": "example.com"
+    }
+  },
+  "imp": [
+    {
+      "id": "1",
+      "banner": { "w": 300, "h": 250 }
+    }
+  ],
+  "source": {
+    "schain": {
+      "ver": "1.0",
+      "complete": 1,
+      "nodes": [
+        {
+          "asi": "ssp.example",
+          "sid": "12345",
+          "hp": 1,
+          "rid": "ssp-req-abc"
+        },
+        {
+          "asi": "exchange.example",
+          "sid": "98765",
+          "hp": 1,
+          "rid": "exchange-req-def"
+        }
+      ]
+    }
+  },
+  "_comment": [
+    "OpenRTB 2.6+: schain is at source.schain. OpenRTB 2.5: source.ext.schain.",
+    "For this chain to verify, https://example.com/ads.txt should contain:",
+    "  ssp.example, 12345, DIRECT",
+    "  exchange.example, 98765, RESELLER",
+    "and ssp.example/sellers.json should list seller_id 12345 as PUBLISHER with domain example.com,",
+    "and exchange.example/sellers.json should list seller_id 98765 as INTERMEDIARY."
+  ]
+}

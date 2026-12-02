@@ -1,0 +1,7 @@
+# ads.txt for a small blog using only Google AdSense
+#
+# Get your publisher ID from AdSense: Account -> Settings -> Account information.
+# Use the "pub-" ID, without the "ca-" prefix.
+
+OWNERDOMAIN=myblog.example
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

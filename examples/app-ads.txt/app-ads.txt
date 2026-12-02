@@ -1,0 +1,24 @@
+# app-ads.txt for developer.example
+# Serve as https://developer.example/app-ads.txt
+#
+# The "Developer website" in every app store listing (Google Play,
+# App Store, Amazon, Roku, etc.) must be https://developer.example
+#
+# One file covers all apps from this developer.
+# All account IDs are placeholders: paste the exact lines each
+# network gives you in its dashboard or documentation.
+
+OWNERDOMAIN=developer.example
+CONTACT=ads@developer.example
+
+# Google AdMob / Ad Manager
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Mediation partners (example placeholders)
+applovin.com, 0000000000000000000000000000000000000000000000000000000000000000, DIRECT
+unity3d.com, 0000000, DIRECT
+facebook.com, 000000000000000, DIRECT, c3e20eee3f780d68
+inmobi.com, 00000000000000000000000000000000, DIRECT, 83e75a7ae333ca9d
+
+# Partners' resellers (copy their full lists)
+pubmatic.com, 100005, RESELLER, 5d62403b186f2ace

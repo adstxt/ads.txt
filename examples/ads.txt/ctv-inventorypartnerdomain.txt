@@ -1,0 +1,19 @@
+# app-ads.txt / ads.txt for a CTV channel that shares ad inventory
+# with a streaming platform (for example, the platform sells some
+# of the channel's ad minutes).
+#
+# INVENTORYPARTNERDOMAIN points buyers to the partner's file so the
+# partner's sellers can also be verified for this channel's inventory:
+#   https://streaming-platform.example/app-ads.txt
+
+OWNERDOMAIN=tv-channel.example
+CONTACT=adsales@tv-channel.example
+INVENTORYPARTNERDOMAIN=streaming-platform.example
+
+# Channel's own sellers
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+pubmatic.com, 100004, DIRECT, 5d62403b186f2ace
+freewheel.tv, 123456, DIRECT
+
+# Audio/video partners
+tritondigital.com, 5001, DIRECT, 19b4454d0b87b58b

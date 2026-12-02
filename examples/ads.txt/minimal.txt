@@ -1,0 +1,4 @@
+# Minimal ads.txt: one ad system, one account
+# Serve as https://example.com/ads.txt
+
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
